@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      src="https://kit.fontawesome.com/8c823e7d28.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Contacts</title>
+    <script src="./js/reveal.js" defer></script>
+  </head>
+  <body>
+    <!-- Nav Bar -->
+    <header id="nav-bar">
+      <div class="container">
+        <nav id="main-nav">
+          <a href="./index.html"
+            ><img src="./img/logo.svg" alt="Logo" id="logo"
+          /></a>
+          <ul>
+            <li class="hideonmobile"><a href="./index.html">Home</a></li>
+            <li class="hideonmobile"><a href="./services.html">Services</a></li>
+            <li class="current hideonmobile"><a href="./contacts.html">Contacts</a></li>
+          </ul>
+          <a href="./contacts.html" class="btn hideonmobile">
+            <span>Get a quote</span>
+            <span class="arrow-north-east">&nearr;</span>
+          </a>
+          <svg class="menu-button" onclick="showSidebar()" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" height="26px" width="26px" fill="#000000"><path d="M5,30V27.22H35V30H5Zm0-8.61V18.61H35v2.78H5Zm0-8.61V10H35v2.78H5Z"/></svg>
+        </nav>
+        <nav class="side-bar">
+          <svg class="close-button" onclick="hideSidebar()" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="26px" width="26px" fill="#000"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./contacts.html">Contacts</a></li>
+          </ul>
+          <a href="./contacts.html" class="btn">
+            <span>Get a quote</span>
+            <span class="arrow-north-east">&nearr;</span>
+          </a>
+        </nav>
+      </div>
+      <div id="overlay" onclick="hideSidebar()"></div>
+    </header>
+    <!-- CONTACTS HERO -->
+    <section id="contacts-hero">
+      <div class="container">
+        <div class="contacts-hero-content">
+          <h4>LODESTAR LOGISTICS</h4>
+          <h1>Let's get moving.</h1>
+          <p>
+            Have a shipment in mind? Tell us what you need and explore how our
+            logistics solutions can support your business.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION B: FORM SECTION -->
+    <section id="contacts-form">
+      <div class="container lift">
+        <div class="contacts-form-content-left">
+          <h6>LET'S WORK TOGETHER</h6>
+          <h3>Request a shipment quote</h3>
+          <p>
+            Share a few details about your shipment, including the cargo type,
+            pickup location, and delivery destination. Use the form to outline
+            your requirements.
+          </p>
+          <img
+            src="./img/04_04_warehouse_facility_dark_no_white_edges.png"
+            alt=""
+          />
+        </div>
+        <div class="contacts-form-content-right">
+          <form action="">
+            <div class="form-item">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                placeholder="Your full name"
+                name="name"
+                id="name"
+              />
+            </div>
+            <div class="form-item">
+              <label for="email">Email</label>
+              <input
+                type="text"
+                placeholder="you@company.com"
+                name="name"
+                id="email"
+              />
+            </div>
+            <div class="form-item">
+              <label for="phone-number">Phone number</label>
+              <input type="tel" placeholder="+234" name="phone-number" />
+            </div>
+            <div class="form-item">
+              <label for="cargo-type">Type of Cargo</label>
+              <select id="cargo-type" name="cargo-type">
+                <option value="" disabled selected>Select cargo type</option>
+                <option value="AP">Agro Products</option>
+                <option value="FMCG">FMCG</option>
+                <option value="HM">Heavy Machinery</option>
+                <option value="O">other</option>
+              </select>
+            </div>
+            <div class="form-item">
+              <label for="pickup">Pickup location</label>
+              <input
+                type="text"
+                placeholder="City or address"
+                name="name"
+                id="pickup"
+              />
+            </div>
+            <div class="form-item">
+              <label for="delivery">Delivery location</label>
+              <input
+                type="text"
+                placeholder="City or address"
+                name="name"
+                id="delivery"
+              />
+            </div>
+            <div class="form-item full">
+              <label for="delivery-date">Preferred delivery date</label>
+              <input
+                type="date"
+                placeholder=""
+                name="name"
+                id="delivery-date"
+              />
+            </div>
+            <div class="form-item full">
+              <label for="describe-task">Additional notes</label>
+              <textarea
+                type="text"
+                placeholder="Tell us about your cargo and timeline"
+                name="describe-task"
+                id=""
+              ></textarea>
+            </div>
+            <button type="submit" class="btn">
+              <span>Submit request</span>
+              <span class="arrow-north-east">&nearr;</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION B -->
+    <section id="section-b">
+      <div class="container">
+        <div class="contacts-card">
+          <h5>TALK TO US</h5>
+          <h2>Direct Contact</h2>
+          <span>
+            <a href="tel:08011111111">
+              <span>08011111111</span>
+              <span class="arrow-north-east">&nearr;</span></a
+            >
+            <a href="mailto:info@lodestarlogistics.com">
+              <span>info@lodestarlogistics.com</span>
+              <span class="arrow-north-east">&nearr;</span></a
+            >
+          </span>
+        </div>
+        <div class="contacts-card">
+          <h5>VISIT US</h5>
+          <h2>Office</h2>
+          <p>34, Ogba, Ikeja, Lagos</p>
+          <a
+            href="https://www.google.com/maps/place/34,+35+Acme+Rd,+Ogba,+Lagos+101233,+Lagos/@6.6254148,3.341043,17z/data=!3m1!4b1!4m6!3m5!1s0x103b93d956d4bb59:0x75a8459096f0c91e!8m2!3d6.6254095!4d3.3436179!16s%2Fg%2F11nxptx1dc?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+            ><span>Open in Google Maps</span>
+            <span class="arrow-north-east">&nearr;</span></a
+          >
+        </div>
+      </div>
+    </section>
+    <!-- FOOTER SECTION -->
+    <footer id="footer">
+      <div class="top-footer">
+        <div class="container">
+          <div class="top-footer-content">
+            <div class="footer-logo">
+              <a href="./index.html"
+                ><img src="./img/logo-white.svg" width="300px" alt="logo"
+              /></a>
+              <p>Moving Business Forward</p>
+            </div>
+            <div class="footer-list">
+              <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./index.html#stats-section">About us</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./services.html#section-c">Our fleet</a></li>
+                <li><a href="./contacts.html#contacts-form">Contacts</a></li>
+                <li><a href="./contacts.html">Get a quote</a></li>
+              </ul>
+            </div>
+            <div class="footer-contact">
+              <ul>
+                <li>
+                  <a href="tel:08011111111">
+                    <span><i class="fa-solid fa-phone"></i></span>
+                    <span>08011111111</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:info@lodestarlogistics.com">
+                    <span><i class="fa-regular fa-envelope"></i></span>
+                    <span>info@lodestarlogistics.com</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.google.com/maps/place/34,+35+Acme+Rd,+Ogba,+Lagos+101233,+Lagos/@6.6254148,3.341043,17z/data=!3m1!4b1!4m6!3m5!1s0x103b93d956d4bb59:0x75a8459096f0c91e!8m2!3d6.6254095!4d3.3436179!16s%2Fg%2F11nxptx1dc?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span><i class="fa-solid fa-location-dot"></i></span>
+                    <span>Open in Google Maps</span>
+                  </a>
+                </li>
+              </ul>
+              <div class="map-animation">
+                <a
+                  href="https://www.google.com/maps/place/Lagos/@6.5482189,3.201559,12z/data=!3m1!4b1!4m6!3m5!1s0x103b8b2ae68280c1:0xdc9e87a367c3d9cb!8m2!3d6.6137395!4d3.3552568!16zL20vMGxuZnk?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 500 250" width="300px">
+                    <!-- map background + city blocks -->
+                    <rect width="500" height="250" fill="#e4e6dc" />
+                    <rect x="20" y="20" width="90" height="50" fill="#f4f4f4" />
+                    <rect
+                      x="140"
+                      y="15"
+                      width="70"
+                      height="60"
+                      fill="#f4f4f4"
+                    />
+                    <rect
+                      x="320"
+                      y="150"
+                      width="90"
+                      height="60"
+                      fill="#f4f4f4"
+                    />
+
+                    <!-- road -->
+                    <path
+                      id="route"
+                      d="M0 230 L330 100 L500 40"
+                      fill="none"
+                      stroke="#fff"
+                      stroke-width="28"
+                    />
+                    <!-- dashed route line -->
+                    <path
+                      d="M0 230 L330 100 L500 40"
+                      fill="none"
+                      stroke="#2f6fe4"
+                      stroke-width="2"
+                      stroke-dasharray="6 6"
+                    />
+
+                    <!-- destination pin -->
+                    <circle cx="330" cy="100" r="9" fill="#2f6fe4" />
+                    <circle cx="330" cy="100" r="3" fill="#fff" />
+
+                    <!-- truck -->
+                    <g>
+                      <rect
+                        x="-12"
+                        y="-7"
+                        width="18"
+                        height="14"
+                        fill="#2f6fe4"
+                      />
+                      <rect
+                        x="6"
+                        y="-4"
+                        width="8"
+                        height="11"
+                        fill="#fff"
+                        stroke="#2f6fe4"
+                      />
+                      <animateMotion
+                        dur="6s"
+                        repeatCount="indefinite"
+                        rotate="auto"
+                      >
+                        <mpath href="#route" />
+                      </animateMotion>
+                    </g>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bottom-footer">
+        <p class="rights">&copy; 2026 Lodestar. All rights reserved</p>
+        <ul class="footer-nav">
+          <li><a href="./services.html">Services</a></li>
+          <li><a href="./contacts.html">Contacts</a></li>
+          <li><a href="./support">Support</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

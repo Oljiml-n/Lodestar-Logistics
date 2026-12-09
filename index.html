@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style></style>
+    <title>Lodestar Logistics</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script
+      src="https://kit.fontawesome.com/8c823e7d28.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="./js/reveal.js" defer></script>
+  </head>
+  <body>
+    <!-- Nav Bar -->
+    <header id="nav-bar">
+      <div class="container">
+        <nav id="main-nav">
+          <a href="./index.html"
+            ><img src="./img/logo.svg" alt="Logo" id="logo"
+          /></a>
+          <ul>
+            <li class="current hideonmobile"><a href="./index.html">Home</a></li>
+            <li class="hideonmobile"><a href="./services.html">Services</a></li>
+            <li class="hideonmobile"><a href="./contacts.html">Contacts</a></li>
+          </ul>
+          <a href="./contacts.html" class="btn hideonmobile">
+            <span>Get a quote</span>
+            <span class="arrow-north-east">&nearr;</span>
+          </a>
+          <svg class="menu-button" onclick="showSidebar()" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" height="26px" width="26px" fill="#000000"><path d="M5,30V27.22H35V30H5Zm0-8.61V18.61H35v2.78H5Zm0-8.61V10H35v2.78H5Z"/></svg>
+        </nav>
+        <nav class="side-bar">
+          <svg class="close-button" onclick="hideSidebar()" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="26px" width="26px" fill="#000"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg>
+          <ul>
+            <li><a class="curr" href="./index.html">Home</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./contacts.html">Contacts</a></li>
+          </ul>
+          <a href="./contacts.html" class="btn">
+            <span>Get a quote</span>
+            <span class="arrow-north-east">&nearr;</span>
+          </a>
+        </nav>
+      </div>
+      <div id="overlay" onclick="hideSidebar()"></div>
+    </header>
+    <!-- Header/ Hero section -->
+    <section id="hero">
+      <div class="hero-container">
+        <div class="hero-box">
+          <div class="hero-box-content">
+            <h2>36</h2>
+            <p>
+              states covered <br />
+              across Nigeria
+            </p>
+            <a href="./contacts.html" class="hero-link">
+              <span class="arrow-east">&rarr;</span>
+              <span>Explore our services</span></a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Section A: Stats Section -->
+    <section id="stats-section">
+      <!-- <div class="number section-number-one"><p>01</p></div> -->
+      <div class="container">
+        <div class="stats-section-top">
+          <div class="stats-section-top-l">
+            <h2 class="l-heading">Your cargo. Our commitment. Every mile.</h2>
+            <img src="./img/photo_2026-11-09_12-37-25.jpg" alt="" />
+          </div>
+          <div class="stats-section-top-r">
+            <p>
+              At Lodestar Logistics, we understand that every shipment
+              represents something important to your business. That's why we
+              focus on dependable transportation, careful coordination, and
+              practical logistics solutions that help businesses move forward.
+            </p>
+            <p>
+              From planning to delivery, our approach is built around clear
+              communication, operational efficiency, and attention to every
+              detail.
+            </p>
+            <p>
+              As one of Nigeria's most established and trustworthy land
+              transportaters, we use industry knowledge to ease your logistics
+              demands. We move agricultural items, Fast-Moving Cunsumer
+              Goods(FMCG), heavy machinery, and much more, with great customer
+              service for every client.
+            </p>
+          </div>
+        </div>
+        <div class="stats-section-bottom">
+          <div class="stats-section-card">
+            <h3 class="counter" data-target="36">0</h3>
+            <p>states covered across Nigeria</p>
+          </div>
+          <div class="stats-section-card">
+            <h3><span class="counter" data-target="24">0</span>/7</h3>
+            <p>customer service and support</p>
+          </div>
+          <div class="stats-section-card">
+            <h3 class="counter" data-target="3">0</h3>
+            <p>specialized truck types</p>
+          </div>
+          <div class="stats-section-card">
+            <h3 class="counter" data-target="5">0</h3>
+            <p>core transport services</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Section B: Services Section -->
+    <section id="services-section">
+      <!-- <div class="number section-number-two"><p>02</p></div> -->
+      <div class="container">
+        <div class="services-section-top">
+          <h3 class="services-section-top-text">
+            Logistics solutions built around your needs.
+          </h3>
+          <a href="./services.html" class="btn services-section-link"
+            ><span>All Services</span>
+            <span class="arrow-north-east">&nearr;</span></a
+          >
+        </div>
+        <div class="services-section-bottom">
+          <div class="services-card">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="51px"
+              height="51px"
+              viewBox="0 0 16 16"
+            >
+              <g fill="#0E6B5C" fill-rule="evenodd">
+                <path
+                  d="M3.1 11.2a.5.5 0 0 1 .4-.2H6a.5.5 0 0 1 0 1H3.75L1.5 15h13l-2.25-3H10a.5.5 0 0 1 0-1h2.5a.5.5 0 0 1 .4.2l3 4a.5.5 0 0 1-.4.8H.5a.5.5 0 0 1-.4-.8z"
+                />
+                <path
+                  d="M4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999z"
+                />
+              </g>
+            </svg>
+            <div class="services-content">
+              <h2>Nationwide Coverage</h2>
+              <p>
+                Delivery across all 36 states of Nigeria, ensuring your goods
+                are transported with care and efficiency.
+              </p>
+            </div>
+            <a href="" class="card-btn btn">
+              <span>Details</span> <span class="arrow-north-east">&nearr;</span>
+            </a>
+          </div>
+          <div class="services-card">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              height="50px"
+              width="50px"
+              fill="#0E6B5C"
+            >
+              <path
+                d="M3.45,22L2.03,20.58l2.43-2.43Q3.73,17.43 3.36,16.5T3,14.58q0-1.03 0.38-1.93t1.08-1.6l1.42-1.4l0.7,0.7Q6.7,9.55 7.05,8.82t0.92-1.3L9.4,6.13l0.7,0.7q0.13-0.8 0.49-1.52Q10.95,4.57 11.53,4l2.85-2.83l1.4,1.4L14.38,4q0.58,0.57 0.93,1.3q0.35,0.72 0.47,1.52L20.6,2L22,3.42L17.2,8.25Q18,8.38 18.73,8.73t1.3,0.92l1.4-1.42l1.43,1.42l-2.8,2.83q-0.57,0.6-1.32,0.96t-1.55,0.49l0.7,0.68L16.48,16q-0.58,0.57-1.31,0.94t-1.54,0.49l0.73,0.7l-1.43,1.43q-0.72,0.72-1.64,1.09T9.38,21q-0.85,0-1.71-0.36T5.9,19.52L3.45,22Zm2.42-5.3q0.43-0.43 0.65-0.96T6.75,14.6q0-0.58-0.22-1.14T5.88,12.48Q5.45,12.9 5.21,13.46T4.98,14.6q0,0.6 0.24,1.14T5.88,16.7ZM9.4,19.02Q10,19 10.55,18.77t0.97-0.65q-0.42-0.43-0.99-0.65T9.4,17.25q-0.57,0-1.14,0.24T7.28,18.15Q7.7,18.58 8.25,18.8Q8.8,19.02 9.4,19.02Zm0-5.85q0.43-0.42 0.65-0.97t0.22-1.13q0-0.6-0.22-1.15Q9.83,9.38 9.4,8.95Q8.98,9.38 8.74,9.92Q8.5,10.48 8.5,11.08q0,0.57 0.24,1.13T9.4,13.18Zm3.55,2.33q0.6,0 1.14-0.24q0.54-0.24 0.96-0.66q-0.43-0.43-0.96-0.65t-1.14-0.22T11.8,13.96t-0.97,0.66q0.42,0.42 0.97,0.65t1.15,0.22Zm0-5.85q0.42-0.42 0.64-0.97Q13.8,8.13 13.8,7.52q0-0.57-0.21-1.14T12.95,5.4q-0.43,0.43-0.66,0.99T12.05,7.52q0,0.6 0.24,1.15q0.24,0.55 0.66,0.97Zm3.53,2.3q0.57,0 1.14-0.24q0.56-0.24 0.99-0.66q-0.45-0.42-1.01-0.65t-1.14-0.22q-0.57,0.03-1.12,0.25t-0.97,0.65q0.42,0.43 0.99,0.66q0.56,0.24 1.14,0.21Z"
+              />
+            </svg>
+            <div class="services-content">
+              <h2>Agro and FMCG transportation</h2>
+              <p>
+                Time-sensitive, perishable goods handled with the utmost care.
+              </p>
+            </div>
+            <a href="" class="card-btn btn">
+              <span>Details</span> <span class="arrow-north-east">&nearr;</span>
+            </a>
+          </div>
+          <div class="services-card">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              height="50px"
+              width="50px"
+              fill="#0E6B5C"
+            >
+              <path
+                d="M18.9,21l-5.48-5.48l2.1-2.1L21,18.9L18.9,21ZM5.1,21L3,18.9L9.9,12L8.2,10.3L7.5,11L6.23,9.73v2.05l-0.7,0.7L2.5,9.45l0.7-0.7H5.25L4,7.5L7.55,3.95q0.5-0.5 1.07-0.73T9.8,3t1.18,0.22t1.07,0.73l-2.3,2.3L11,7.5L10.3,8.2L12,9.9l2.25-2.25q-0.1-0.27-0.16-0.57t-0.06-0.6q0-1.47 1.01-2.49t2.49-1.01q0.38,0 0.71,0.07q0.34,0.08 0.69,0.23L16.45,5.75l1.8,1.8l2.48-2.48q0.18,0.35 0.24,0.69t0.06,0.71q0,1.48-1.01,2.49Q19,9.98 17.53,9.98q-0.3,0-0.6-0.05q-0.3-0.05-0.57-0.17L5.1,21Z"
+              />
+            </svg>
+            <div class="services-content">
+              <h2>Construction equipment delivery</h2>
+              <p>
+                Heavy machinery, materials and equipment, with no delays to your
+                operations
+              </p>
+            </div>
+            <a href="" class="card-btn btn"
+              ><span>Details</span>
+              <span class="arrow-north-east">&nearr;</span></a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION C: ANIMATION CARD -->
+    <div class="iso">
+      <div class="container">
+        <div
+          class="iso-scene"
+          role="img"
+          aria-label="Illustration of a container yard with a rail line"
+        ></div>
+
+        <!-- optional labels, positioned in % over the scene -->
+        <a class="iso-pill" href="#services" style="left: 44%; top: 1%"
+          >Our fleet <i>&#8599;</i></a
+        >
+        <span class="iso-pill" style="left: 62%; top: 24%">24/7 support</span>
+        <span class="iso-pill" style="left: 26%; top: 44%"
+          >Nationwide coverage</span
+        >
+        <span class="iso-pill" style="left: 58%; top: 60%"
+          >Real-time tracking</span
+        >
+        <span class="iso-pill" style="left: 6%; top: 76%"
+          >On-time delivery</span
+        >
+      </div>
+    </div>
+    <!-- SECTION D: REASONS SECTION  -->
+    <section id="reasons-section">
+      <div class="container">
+        <h4 class="reasons-top">Why choose Lodestar Logistics?</h4>
+        <div class="reasons-bottom">
+          <div class="reasons-bottom-info">
+            <h5 class="reasons-bottom-content">Dependable Services</h5>
+            <p>
+              A consistent approach to managing shipments and supporting your
+              transportation requirements.
+            </p>
+          </div>
+          <div class="reasons-bottom-info">
+            <h5 class="reasons-bottom-content">Efficient Planning</h5>
+            <p>
+              Thoughtful coordination designed to make the movement of goods
+              more organised and efficient.
+            </p>
+          </div>
+          <div class="reasons-bottom-info">
+            <h5 class="reasons-bottom-content">Customer Focus</h5>
+            <p>
+              We put communication and your business requirements at the centre
+              of every logistics decision.
+            </p>
+          </div>
+          <div class="reasons-bottom-info">
+            <h5 class="reasons-bottom-content">Flexible Solutions</h5>
+            <p>
+              Transportation solutions designed to accommodate different cargo
+              requirements and delivery needs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION E: Mission and Vision -->
+    <section id="mission-vision">
+      <div class="container">
+        <h2>What drives us forward</h2>
+        <div class="mission-vision-content">
+          <div class="mission-vision-card">
+            <span class="number">01</span>
+            <h5>Our mission</h5>
+            <p>
+              To simplify the movement of goods through dependable logistics
+              solutions, efficient coordination, and a commitment to customer
+              satisfaction.
+            </p>
+            <p>
+              To create value for our clients by combining operational
+              excellence, industry expertise, and a customer-first approach.
+            </p>
+            <p>
+              To strengthen trade and commerce across Nigeria by providing
+              accessible, flexible, and sustainable logistics solutions.
+            </p>
+            <p>
+              To provide secure, cost-effective, and dependable transportation
+              services that help businesses move forward with confidence.
+            </p>
+          </div>
+          <div class="mission-vision-card">
+            <span class="number">02</span>
+            <h5>Our vision</h5>
+            <p>
+              To become a trusted logistics partner recognised for reliability,
+              innovation, and excellence in transportation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION F: FOUNDER -->
+    <section id="founder-section">
+      <div class="container">
+        <div class="founder-content-left">
+          <h2>A word from our founder</h2>
+          <img src="./img/Lodestar Logistics Executive Portrait.png" alt="" />
+        </div>
+        <div class="founder-content-right">
+          <h4>"Every successful delivery starts with a commitment."</h4>
+          <p>
+            Logistics is about more than moving cargo from one location to
+            another. It is about understanding business needs, coordinating
+            resources, and making sure every stage of the journey is handled
+            with care.
+          </p>
+          <p>
+            At Lodestar Logistics, our approach is centred on accountability,
+            communication, and delivering practical transportation solutions.
+          </p>
+          <p>
+            Moving Business Forward. We don't just transport goods; we ensure
+            your success through innovative solutions tailored to your needs.
+          </p>
+          <p>Mr. Dan Venroe, founder & CEO</p>
+        </div>
+      </div>
+    </section>
+    <!-- CLIENTS SECTION -->
+    <section id="clients-section">
+      <div class="container">
+        <div class="client-content-left">
+          <h3>Built around business needs.</h3>
+          <p>
+            Supporting different industries with practical transportation and
+            logistics solutions.
+          </p>
+        </div>
+        <div class="client-card">
+          <h5>For Businesses</h5>
+          <p>Logistics solutions that support daily operations.</p>
+        </div>
+        <div class="client-card">
+          <h5>For Industries</h5>
+          <p>Transportation support for different cargo requirements.</p>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION G: FORM SECTION -->
+    <section id="form-section">
+      <div class="container">
+        <div class="form-section-content-left">
+          <h6>START A CONVERSATION</h6>
+          <h3>Contact us today for your transportation needs</h3>
+          <p>
+            Tell us about your cargo and we will prepare a quote tailored to
+            you.
+          </p>
+        </div>
+        <div class="form-section-content-right">
+          <form action="">
+            <div class="form-item">
+              <label for="name">Name</label>
+              <input type="text" placeholder="Your full name" name="name" />
+            </div>
+            <div class="form-item">
+              <label for="phone-number">Phone number</label>
+              <input type="tel" placeholder="+234" name="phone-number" />
+            </div>
+            <div class="form-item">
+              <label for="describe-task">Describe your task</label>
+              <textarea
+                type="text"
+                placeholder="Cargo type, pickup and delivery locations"
+                name="describe-task"
+                id=""
+              ></textarea>
+            </div>
+            <button type="submit" class="btn">
+              <span>Request a quote</span>
+              <span class="arrow-north-east">&nearr;</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer id="footer">
+      <div class="top-footer">
+        <div class="container">
+          <div class="top-footer-content">
+            <div class="footer-logo">
+              <a href="./index.html"
+                ><img src="./img/logo-white.svg" width="300px" alt="logo"
+              /></a>
+              <p>Moving Business Forward</p>
+            </div>
+            <div class="footer-list">
+              <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./index.html#stats-section">About us</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./services.html#section-c">Our fleet</a></li>
+                <li><a href="./contacts.html#contacts-form">Contacts</a></li>
+                <li><a href="./contacts.html">Get a quote</a></li>
+              </ul>
+            </div>
+            <div class="footer-contact">
+              <ul>
+                <li>
+                  <a href="tel:08011111111">
+                    <span><i class="fa-solid fa-phone"></i></span>
+                    <span>08011111111</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:info@lodestarlogistics.com">
+                    <span><i class="fa-regular fa-envelope"></i></span>
+                    <span>info@lodestarlogistics.com</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.google.com/maps/place/34,+35+Acme+Rd,+Ogba,+Lagos+101233,+Lagos/@6.6254148,3.341043,17z/data=!3m1!4b1!4m6!3m5!1s0x103b93d956d4bb59:0x75a8459096f0c91e!8m2!3d6.6254095!4d3.3436179!16s%2Fg%2F11nxptx1dc?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span><i class="fa-solid fa-location-dot"></i></span>
+                    <span>Open in Google Maps</span>
+                  </a>
+                </li>
+              </ul>
+              <div class="map-animation">
+                <a
+                  href="https://www.google.com/maps/place/Lagos/@6.5482189,3.201559,12z/data=!3m1!4b1!4m6!3m5!1s0x103b8b2ae68280c1:0xdc9e87a367c3d9cb!8m2!3d6.6137395!4d3.3552568!16zL20vMGxuZnk?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 500 250" width="300px">
+                    <!-- map background + city blocks -->
+                    <rect width="500" height="250" fill="#e4e6dc" />
+                    <rect x="20" y="20" width="90" height="50" fill="#f4f4f4" />
+                    <rect
+                      x="140"
+                      y="15"
+                      width="70"
+                      height="60"
+                      fill="#f4f4f4"
+                    />
+                    <rect
+                      x="320"
+                      y="150"
+                      width="90"
+                      height="60"
+                      fill="#f4f4f4"
+                    />
+
+                    <!-- road -->
+                    <path
+                      id="route"
+                      d="M0 230 L330 100 L500 40"
+                      fill="none"
+                      stroke="#fff"
+                      stroke-width="28"
+                    />
+                    <!-- dashed route line -->
+                    <path
+                      d="M0 230 L330 100 L500 40"
+                      fill="none"
+                      stroke="#2f6fe4"
+                      stroke-width="2"
+                      stroke-dasharray="6 6"
+                    />
+
+                    <!-- destination pin -->
+                    <circle cx="330" cy="100" r="9" fill="#2f6fe4" />
+                    <circle cx="330" cy="100" r="3" fill="#fff" />
+
+                    <!-- truck -->
+                    <g>
+                      <rect
+                        x="-12"
+                        y="-7"
+                        width="18"
+                        height="14"
+                        fill="#2f6fe4"
+                      />
+                      <rect
+                        x="6"
+                        y="-4"
+                        width="8"
+                        height="11"
+                        fill="#fff"
+                        stroke="#2f6fe4"
+                      />
+                      <animateMotion
+                        dur="6s"
+                        repeatCount="indefinite"
+                        rotate="auto"
+                      >
+                        <mpath href="#route" />
+                      </animateMotion>
+                    </g>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bottom-footer">
+        <p class="rights">&copy; 2026 Lodestar. All rights reserved</p>
+        <ul class="footer-nav">
+          <li><a href="./services.html">Services</a></li>
+          <li><a href="./contacts.html">Contacts</a></li>
+          <li><a href="./support">Support</a></li>
+        </ul>
+      </div>
+    </footer>
+    <script type="module">
+      import { mountIsoScene } from "./js/index.js";
+      document.querySelectorAll(".iso").forEach((el) => mountIsoScene(el));
+    </script>
+    <script src="./js/counter.js"></script>
+  </body>
+</html>
