@@ -20,7 +20,7 @@
 // })
 
 const numbers = document.querySelectorAll(".counter");
-const duration = 1000; // total time for each number, in milliseconds
+const duration = 500; // total time for each number, in milliseconds
 
 function startCounter(number) {
   const target = +number.getAttribute("data-target");
