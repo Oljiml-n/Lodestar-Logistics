@@ -376,14 +376,13 @@ img {
 }
 
 #hero .hero-container {
-  background: url(../img/01_01_truck_branding_sunset_dark_no_white_edges.png)
+  background: url(../img/Branding.webp)
     no-repeat center right/cover;
   max-width: var(--max-width);
   height: 70vh;
   margin: auto;
   overflow: hidden;
   position: relative;
-  border-radius: 0 0 20px 20px;
 }
 
 #hero .hero-box {
@@ -826,7 +825,7 @@ img {
 /* SERVICES PAGE */
 /* SERVICES HERO SECTION */
 #services-hero {
-  background: url(../img/Stacked\ Containers\ Against\ the\ Sky.png) no-repeat
+  background: url(../img/Containers.webp) no-repeat
     center right/cover;
   min-height: 50vh;
   max-width: var(--max-width);
@@ -979,7 +978,7 @@ img {
 /* SECTION A */
 #contacts-hero {
   min-height: 50vh;
-  background: url(../img/Cinematic\ Container\ Yard\ Operations.png) no-repeat
+  background: url(../img/Yard.webp) no-repeat
     right/cover;
   padding: 3rem 0;
   align-content: center;
@@ -1493,6 +1492,7 @@ a.iso-pill:hover {
   }
   #hero {
     height: auto;
+    margin-bottom: 2rem;
   }
 
   #hero .hero-container {
@@ -1873,6 +1873,9 @@ a.iso-pill:hover {
     border-radius: 30px;
   }
 
+  #reasons-section .container .reasons-top {
+    margin-bottom: 2rem;
+  }
   #reasons-section .container .reasons-bottom {
     grid-template-columns: 1fr;
   }
